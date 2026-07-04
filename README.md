@@ -363,9 +363,9 @@ MIT License
 
 ## 联系方式
 
-- GitHub: https://github.com/geeeeeeeek
-- 个人主页: https://web.gitapp.cn
-- Email: kefu308@gmail.com
+- GitHub: https://github.com/xiaomajie123
+- 个人主页: https://xiaoma.qzz.io
+- Email: 2993506936@qq.com
 
 ---
 
