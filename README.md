@@ -15,9 +15,8 @@
 
 ## 在线预览
 
-- GitHub Pages: https://geeeeeeeek.github.io/web_tool/
-- Vercel: https://web-tool-omega.vercel.app/
-- Cloudflare Pages: https://web-a55.pages.dev/
+- GitHub Pages: [https://github.com/xiaomajie123]/web_tool/
+- Cloudflare Pages: web-tool-35x.pages.dev
 
 ## 快速开始
 
@@ -25,7 +24,7 @@
 
 1. 克隆项目到本地
 ```bash
-git clone https://github.com/geeeeeeeek/web_tool.git
+git clone https://github.com/xiaomajie123/web_tool.git
 cd web_tool
 ```
 
